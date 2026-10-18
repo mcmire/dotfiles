@@ -24,10 +24,35 @@ vim.opt.rtp:prepend(lazypath)
 vim.api.nvim_create_autocmd('VimEnter', {
   desc = 'Start Vim with file tree of current directory when no files passed',
   group = vim.api.nvim_create_augroup('custom-ensure-file-tree-on-start', { clear = true }),
-  callback = function()
-    if vim.fn.argc() == 0 then
-      vim.cmd 'silent! edit .'
+  callback = function(data)
+    local first_arg = vim.fn.argv(0)
+
+    if type(first_arg) == 'string' and string.match(first_arg, '^.git/') then
+      return
     end
+
+    local path
+    if type(data.file) == 'string' then
+      if vim.fn.isdirectory(data.file) == 1 then
+        path = data.file
+      elseif vim.fn.filereadable(data.file) == 1 then
+        path = vim.fs.dirname(data.file)
+      end
+    else
+      path = vim.fn.getcwd()
+    end
+
+    -- create a new, empty buffer
+    -- vim.cmd.enew()
+
+    -- wipe the directory buffer
+    -- vim.cmd.bw(data.buf)
+
+    -- change to the directory
+    -- vim.cmd.cd(path)
+
+    -- open the tree
+    require('nvim-tree.api').tree.open { path = path, find_file = true }
   end,
 })
 
