@@ -35,47 +35,143 @@
             "context": 500000
           }
         },
-        "claude-opus-4-8": {
-          "name": "Claude Opus 4.8",
-          "settings": {
-            "thinking": {
-              "type": "adaptive",
-              "display": "summarized"
-            }
-          },
-          "limit": {
-            "context": 1000000
-          }
-        },
-        "claude-opus-5-5": {
-          "name": "Claude Opus 5.5",
-          "settings": {
-            "thinking": {
-              "type": "adaptive",
-              "display": "summarized"
-            }
-          },
-          "limit": {
-            "context": 1000000
-          }
-        },
-        "claude-sonnet-5-5": {
-          "name": "Claude Sonnet 5.5",
-          "settings": {
-            "thinking": {
-              "type": "adaptive",
-              "display": "summarized"
-            }
-          },
-          "limit": {
-            "context": 1000000
-          }
-        },
         "gemini-3.8-flash": {
           "name": "Gemini 3.8 Flash",
           "limit": {
             "context": 500000
           }
+        },
+        "gemini-4-neon": {
+          "name": "Gemini 4 Neon",
+          "limit": {
+            "context": 500000
+          },
+          "variants": [
+            {
+              "id": "none",
+              "settings": {
+                "reasoningEffort": "none"
+              }
+            },
+            {
+              "id": "minimal",
+              "settings": {
+                "reasoningEffort": "minimal"
+              }
+            },
+            {
+              "id": "low",
+              "settings": {
+                "reasoningEffort": "low"
+              }
+            },
+            {
+              "id": "medium",
+              "settings": {
+                "reasoningEffort": "medium"
+              }
+            },
+            {
+              "id": "high",
+              "settings": {
+                "reasoningEffort": "high"
+              }
+            },
+            {
+              "id": "xhigh",
+              "settings": {
+                "reasoningEffort": "xhigh"
+              }
+            }
+          ]
+        },
+        "gemini-4-hydrogen": {
+          "name": "Gemini 4 Hydrogen",
+          "limit": {
+            "context": 500000
+          },
+          "variants": [
+            {
+              "id": "none",
+              "settings": {
+                "reasoningEffort": "none"
+              }
+            },
+            {
+              "id": "minimal",
+              "settings": {
+                "reasoningEffort": "minimal"
+              }
+            },
+            {
+              "id": "low",
+              "settings": {
+                "reasoningEffort": "low"
+              }
+            },
+            {
+              "id": "medium",
+              "settings": {
+                "reasoningEffort": "medium"
+              }
+            },
+            {
+              "id": "high",
+              "settings": {
+                "reasoningEffort": "high"
+              }
+            },
+            {
+              "id": "xhigh",
+              "settings": {
+                "reasoningEffort": "xhigh"
+              }
+            }
+          ]
+        },
+        "gemini-4-carbon": {
+          "name": "Gemini 4 Carbon",
+          "limit": {
+            "context": 500000
+          },
+          "variants": [
+            {
+              "id": "none",
+              "settings": {
+                "reasoningEffort": "none"
+              }
+            },
+            {
+              "id": "minimal",
+              "settings": {
+                "reasoningEffort": "minimal"
+              }
+            },
+            {
+              "id": "low",
+              "settings": {
+                "reasoningEffort": "low"
+              }
+            },
+            {
+              "id": "medium",
+              "settings": {
+                "reasoningEffort": "medium"
+              }
+            },
+            {
+              "id": "high",
+              "settings": {
+                "reasoningEffort": "high"
+              }
+            },
+            {
+              "id": "xhigh",
+              "settings": {
+                "reasoningEffort": "xhigh"
+              }
+            }
+          ]
         },
         "glm-5p3": {
           "name": "GLM 5.3",
@@ -183,8 +279,8 @@
             "context": 1000000
           }
         },
-        "gpt-6.1-sol": {
-          "name": "GPT 6.1 Sol",
+        "gpt-6.2-sol": {
+          "name": "GPT 6.2 Sol",
           "variants": [
             {
               "id": "none",
