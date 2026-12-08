@@ -6,7 +6,7 @@
   unstage = reset HEAD
   verified-commits = log --pretty="format:'commit %H (%G?) %d%nAuthor: %ae%nDate: %cd%n%s%n'"
 [blame]
-  # pager = delta
+  pager = delta
 [checkout]
   defaultRemote = origin
 [color "status"]
@@ -19,9 +19,9 @@
   verbose = true
 [core]
   excludesFile = ~/.gitignore
-  # pager = delta
+  pager = delta
 [delta]
-  # diff-so-fancy = true
+  diff-so-fancy = true
   features = navigate selenized
   syntax-theme = Selenized Dark
   # hyperlinks = true
@@ -69,8 +69,8 @@
   clean = git-lfs clean -- %f
 [include]
   path = /opt/homebrew/share/git-delta/themes.gitconfig
-# [interactive]
-#   diffFilter = delta --color-only
+[interactive]
+  diffFilter = delta --color-only
 [init]
   defaultBranch = main
 [merge]
