@@ -72,6 +72,7 @@ benchmarked-source ~/.zsh/google-cloud-sdk.zsh
 benchmarked-source ~/.zsh/haskell.zsh
 benchmarked-source ~/.zsh/history.zsh
 benchmarked-source ~/.zsh/java.zsh
+benchmarked-source ~/.zsh/mise.zsh
 benchmarked-source ~/.zsh/opencode.zsh
 benchmarked-source ~/.zsh/orb-stack.zsh
 benchmarked-source ~/.zsh/perl6.zsh
@@ -96,3 +97,4 @@ if [[ -f ~/.zshrc.local ]]; then
 fi
 
 #echo "(end of .zshrc) PATH: $PATH"
+eval "$(mise activate zsh)"
