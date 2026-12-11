@@ -1,0 +1,66 @@
+gui:
+  colorScheme: auto
+  darkTheme:
+    activeBorderColor:
+      - '#4695f7'
+      - bold
+    inactiveBorderColor:
+      - '#72898f'
+    searchingActiveBorderColor:
+      - '#dbb32d'
+      - bold
+    optionsTextColor:
+      - '#41c7b9'
+    selectedLineFgColor:
+      - '#cad8d9'
+      - bold
+    selectedLineBgColor:
+      - '#2d5b69'
+    inactiveViewSelectedLineBgColor:
+      - '#184956'
+    cherryPickedCommitFgColor:
+      - '#af88eb'
+    cherryPickedCommitBgColor:
+      - '#2d5b69'
+    markedBaseCommitFgColor:
+      - '#41c7b9'
+    markedBaseCommitBgColor:
+      - '#184956'
+    unstagedChangesColor:
+      - '#fa5750'
+    defaultFgColor:
+      - '#adbcbc'
+  lightTheme:
+    activeBorderColor:
+      - '#006dce'
+      - bold
+    inactiveBorderColor:
+      - '#909995'
+    searchingActiveBorderColor:
+      - '#a78300'
+      - bold
+    optionsTextColor:
+      - '#00978a'
+    selectedLineFgColor:
+      - '#3a4d53'
+      - bold
+    selectedLineBgColor:
+      - '#d5cdb6'
+    inactiveViewSelectedLineBgColor:
+      - '#ece3cc'
+    cherryPickedCommitFgColor:
+      - '#825dc0'
+    cherryPickedCommitBgColor:
+      - '#d5cdb6'
+    markedBaseCommitFgColor:
+      - '#00978a'
+    markedBaseCommitBgColor:
+      - '#ece3cc'
+    unstagedChangesColor:
+      - '#cc1729'
+    defaultFgColor:
+      - '#53676d'
+
+git:
+  diffRenderers:
+    - command: delta --{{colorScheme}} --paging=never
