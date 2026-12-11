@@ -58,7 +58,8 @@ alias grhu="g reset HEAD~"
 
 # Branches
 alias gb="g branch"
-alias gbd="git delete-branch-and-remote"
+alias gbd="git branch -D"
+alias gbD="git delete-branch-and-remote"
 alias gbm="gb --move --force"
 
 # Diffing
