@@ -9,6 +9,8 @@
   - "carries" (replace with "has", e.g., "A mutation in the `error` state always carries a non-null `error`." -> "A mutation in the `error` state always has a non-null `error`.")
   - "carrying" (replace with "containing")
   - "load-bearing"
+  - "shape(s)" as a verb (e.g. "A few options shape how TQ behaves" -> "TQ provides a few ways to customize its behavior")
+- Don't personify abstract concepts unnecessarily (e.g. "Data stays in controller state after nothing uses it anymore" -> "Data stays in controller state after it is no longer needed").
 
 ## Writing code
 
