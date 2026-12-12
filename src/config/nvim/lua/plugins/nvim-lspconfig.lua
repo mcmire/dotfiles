@@ -163,6 +163,12 @@ return {
         end,
       },
       prettierd = {},
+
+      -- Elm
+      elmls = {},
+      elm_format = {},
+
+      -- Oxc
       oxfmt = {},
       oxlint = {
         cmd = { 'oxlint', '--lsp' },
