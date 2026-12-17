@@ -166,7 +166,7 @@ return {
 
       -- Elm
       elmls = {},
-      elm_format = {},
+      ['elm-format'] = {},
 
       -- Oxc
       oxfmt = {},
