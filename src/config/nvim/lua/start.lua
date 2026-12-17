@@ -27,7 +27,7 @@ vim.api.nvim_create_autocmd('VimEnter', {
   callback = function(data)
     local first_arg = vim.fn.argv(0)
 
-    if type(first_arg) == 'string' and string.match(first_arg, '^.git/') then
+    if type(first_arg) == 'string' and (string.match(first_arg, '^.git/') or string.match(first_arg, '^/private')) then
       return
     end
 
