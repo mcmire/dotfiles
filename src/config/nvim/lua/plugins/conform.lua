@@ -1,3 +1,5 @@
+local languages_with_slow_formatters = { javascript = true, typescript = true, json = true }
+
 return {
   'stevearc/conform.nvim',
   event = { 'BufWritePre', 'BufWritePost' },
@@ -21,8 +23,7 @@ return {
       -- Disable "format_on_save lsp_fallback" for languages that don't
       -- have a well standardized coding style, and for slow formatters (like
       -- Prettier).
-      local disable_filetypes = { c = true, cpp = true, javascript = true, typescript = true, json = true }
-      if disable_filetypes[vim.bo[bufnr].filetype] then
+      if languages_with_slow_formatters[vim.bo[bufnr].filetype] then
         return nil
       else
         return {
@@ -33,8 +34,7 @@ return {
     format_after_save = function(bufnr)
       -- Only use this hook for slow formatters (like Prettier).
       -- See <https://github.com/stevearc/conform.nvim/issues/401#issuecomment-2108453243>
-      local enable_filetypes = { javascript = true, typescript = true, json = true }
-      if enable_filetypes[vim.bo[bufnr].filetype] then
+      if languages_with_slow_formatters[vim.bo[bufnr].filetype] then
         return {}
       else
         return nil
@@ -47,6 +47,7 @@ return {
       json = { 'oxfmt', 'prettierd', stop_after_first = true },
       ruby = { 'prettierd', stop_after_first = true },
       markdown = { 'oxfmt', 'prettierd', stop_after_first = true },
+      elm = { 'elm-format' },
 
       -- Conform can also run multiple formatters sequentially
       -- python = { "isort", "black" },
